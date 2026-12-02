@@ -23,6 +23,7 @@ function speak() {
         return voice.name == 'Google UK English Male';
       })[0];
 
+      window.speechSynthesis.cancel();
       window.speechSynthesis.speak(voiceMessage);
 
     }
